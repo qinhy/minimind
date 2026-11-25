@@ -7,10 +7,10 @@
 <div align="center">
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=jingyaogong/minimind)
-[![GitHub Repo stars](https://img.shields.io/github/stars/jingyaogong/minimind?style=social)](https://github.com/jingyaogong/minimind/stargazers)
+[![GitHub Repo stars](https://img.shields.io/github/stars/jingyaogong/minimind?style=social)](https://github.com/qinhy/minimind/stargazers)
 [![GitHub Code License](https://img.shields.io/github/license/jingyaogong/minimind)](LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/jingyaogong/minimind)](https://github.com/jingyaogong/minimind/commits/master)
-[![GitHub pull request](https://img.shields.io/badge/PRs-welcome-blue)](https://github.com/jingyaogong/minimind/pulls)
+[![GitHub last commit](https://img.shields.io/github/last-commit/jingyaogong/minimind)](https://github.com/qinhy/minimind/commits/master)
+[![GitHub pull request](https://img.shields.io/badge/PRs-welcome-blue)](https://github.com/qinhy/minimind/pulls)
 [![Collection](https://img.shields.io/badge/🤗-MiniMind%20%20Collection-blue)](https://huggingface.co/collections/jingyaogong/minimind-66caf8d999f5c7fa64f399e5)
 
 </div>
@@ -34,7 +34,7 @@
 * This open-source project aims to train MiniMind, an ultra-small language model with about 64M parameters, entirely from scratch with only about RMB 3 in cost and 2 hours of training time.
 * The MiniMind series is intentionally lightweight. The smallest model on the main branch is about $\frac{1}{2700}$ the size of GPT-3, making full training and reproduction feasible even on ordinary personal GPUs.
 * The project provides a minimalist model architecture and an end-to-end LLM training pipeline, covering MoE, data cleaning, pretraining, Supervised Fine-Tuning (SFT), LoRA, RLHF (DPO), RLAIF (PPO / GRPO / CISPO), Tool Use, Agentic RL, Adaptive Thinking, and Model Distillation.
-* MiniMind has also been extended to a vision model [MiniMind-V](https://github.com/jingyaogong/minimind-v), a multimodal Omni model [MiniMind-O](https://github.com/jingyaogong/minimind-o), a diffusion language model (MiniMind-dLM), and a linear attention model (MiniMind-Linear). See [Discussion](https://github.com/jingyaogong/minimind/discussions) for details.
+* MiniMind has also been extended to a vision model [MiniMind-V](https://github.com/qinhy/minimind-v), a multimodal Omni model [MiniMind-O](https://github.com/qinhy/minimind-o), a diffusion language model (MiniMind-dLM), and a linear attention model (MiniMind-Linear). See [Discussion](https://github.com/qinhy/minimind/discussions) for details.
 * All core algorithms are implemented directly in native PyTorch, without relying on high-level abstractions from third-party libraries.
 * MiniMind is both an end-to-end open-source reproduction of the LLM training pipeline and a hands-on tutorial for learning how LLMs are built.
 * We hope this project can provide a reproducible, understandable, and extensible starting point for more people, share the joy of creation, and help move the broader AI community forward.
@@ -127,7 +127,7 @@ At the same time, third-party LLM frameworks and toolkits such as `transformers`
 - Supports evaluation on third-party benchmark suites such as C-Eval, C-MMLU, OpenBookQA, etc., and supports RoPE long context extrapolation through YaRN.
 - Provides a lightweight OpenAI-compatible API server for integration with third-party Chat UIs such as FastGPT and Open-WebUI, with support for `reasoning_content`, `tool_calls`, and `open_thinking`.
 - Provides a minimalist chat WebUI based on Streamlit, supporting thinking display, tool selection, and multi-turn Tool Call.
-- Includes experimental extensions: diffusion language model ([dLM](https://github.com/jingyaogong/minimind/discussions/618)) and linear attention model ([Linear Attention](https://github.com/jingyaogong/minimind/discussions/704)), both of which can be further trained from the main autoregressive model.
+- Includes experimental extensions: diffusion language model ([dLM](https://github.com/qinhy/minimind/discussions/618)) and linear attention model ([Linear Attention](https://github.com/qinhy/minimind/discussions/704)), both of which can be further trained from the main autoregressive model.
 
 #### 🎉 Released Model List
 
@@ -182,7 +182,7 @@ At the same time, third-party LLM frameworks and toolkits such as `transformers`
 <summary> <b>2025-04-26</b> </summary>
 
 - Major update
-- For compatibility needs, visit [🔗Old Repository Content🔗](https://github.com/jingyaogong/minimind/tree/7da201a944a90ed49daef8a0265c959288dff83a).
+- For compatibility needs, visit [🔗Old Repository Content🔗](https://github.com/qinhy/minimind/tree/7da201a944a90ed49daef8a0265c959288dff83a).
 - MiniMind model parameters completely renamed, aligned with Transformers library models (unified naming).
 - generate method refactored, inheriting from GenerationMixin class.
 - 🔥Supports popular third-party ecosystems such as llama.cpp, vllm, ollama.
@@ -205,7 +205,7 @@ After this update, maintenance for the entire `minimind-v1` series will be disco
 **2025-02-09**
 - Major update since release, Release minimind2 Series.
 - Code almost entirely refactored, using a more concise and clear unified structure.
-  For compatibility needs with old code, visit [🔗Old Repository Content🔗](https://github.com/jingyaogong/minimind/tree/6e9cd28ef9b34a0a10afbdf6f59e65cb6e628efb).
+  For compatibility needs with old code, visit [🔗Old Repository Content🔗](https://github.com/qinhy/minimind/tree/6e9cd28ef9b34a0a10afbdf6f59e65cb6e628efb).
 - Eliminated data preprocessing steps. Unified dataset format, switched to `jsonl` format to avoid dataset download confusion issues.
 - minimind2 series significantly improved performance compared to MiniMind-V1.
 - Minor issues: {kv-cache implementation more standard, MoE load balancing loss now considered, etc.}
@@ -218,7 +218,7 @@ After this update, maintenance for the entire `minimind-v1` series will be disco
 
 **2024-10-05**
 - Extended multimodal capability for MiniMind --- Vision
-- Visit the sibling project [minimind-v](https://github.com/jingyaogong/minimind-v) for details!
+- Visit the sibling project [minimind-v](https://github.com/qinhy/minimind-v) for details!
 
 **2024-09-27**
 - 09-27 updated pretrain dataset preprocessing method, to ensure text integrity, abandoned preprocessing into .bin format for training (slight sacrifice in training speed).
@@ -252,17 +252,26 @@ After this update, maintenance for the entire `minimind-v1` series will be disco
 * Ubuntu==20.04
 * CUDA==12.2
 * Python==3.10.16
-* [requirements.txt](./requirements.txt)
+* [pyproject.toml](./pyproject.toml) / [uv.lock](./uv.lock)
 
 </details>
 
 ## Step 0
 
+This project uses [uv](https://docs.astral.sh/uv/) to manage Python versions and dependencies (CUDA PyTorch `cu126` is installed by default on Linux/Windows; macOS uses the PyPI/MPS build):
+
 ```bash
-# Clone repository and install dependencies
-git clone --depth 1 https://github.com/jingyaogong/minimind
-cd minimind && pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple
+# Clone repository and sync dependencies (CUDA PyTorch enabled by default)
+git clone --depth 1 https://github.com/qinhy/minimind
+cd minimind
+uv sync
+# Optional mirror: --default-index https://mirrors.aliyun.com/pypi/simple
+# To switch to CPU or another CUDA version (cpu / cu124 / cu126 / cu128 / cu130):
+# uv sync --no-default-groups --group cu130
+# uv sync --no-default-groups --group cpu
 ```
+
+> With the default CUDA group, you can run commands directly with `uv run ...` or activate `.venv` (Linux/macOS: `source .venv/bin/activate`; Windows: `.venv\Scripts\activate`). If you switched to a non-default backend via `--no-default-groups --group ...`, run with `uv run --no-sync ...` or activate `.venv` first.
 
 ## Ⅰ 🚀 Model Inference
 
@@ -271,7 +280,7 @@ cd minimind && pip install -r requirements.txt -i https://mirrors.aliyun.com/pyp
 In the project root directory:
 ```bash
 # Method 1
-modelscope download --model gongjy/minimind-3 --local_dir ./minimind-3
+uv run modelscope download --model gongjy/minimind-3 --local_dir ./minimind-3
 # Method 2
 git clone https://huggingface.co/jingyaogong/minimind-3
 ```
@@ -280,17 +289,16 @@ git clone https://huggingface.co/jingyaogong/minimind-3
 
 ```bash
 # Method 1: Using Transformers format model
-python eval_llm.py --load_from ./minimind-3
+uv run eval_llm.py --load_from ./minimind-3
 # Method 2: Based on PyTorch model (ensure corresponding weights are in the ./out directory)
-python eval_llm.py --load_from ./model --weight full_sft
+uv run eval_llm.py --load_from ./model --weight full_sft
 ```
 
 ### 3' (Optional) WebUI
 
 ```bash
-# May need `python>=3.10`, install `pip install streamlit`
 # ⚠️ You must first copy the transformers-format model folder into ./scripts/ (e.g.: cp -r minimind-3 ./scripts/minimind-3). The web_demo script will auto-scan subdirectories containing weight files; it will throw an error if none are found.
-cd scripts && streamlit run web_demo.py
+cd scripts && uv run streamlit run web_demo.py
 ```
 
 ### 4' (Optional) Third-party Inference Frameworks
@@ -307,14 +315,13 @@ vllm serve /path/to/model --served-model-name "minimind"
 <details>
 <summary>Note: Confirm Torch's available backend in advance</summary>
 
-```python
-import torch
-print(torch.cuda.is_available())
+```bash
+uv run python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
 ```
 
 If you plan to use CUDA for training, it is recommended to first confirm whether the current environment has correctly recognized the GPU.  
 If `cuda` is not available, you can still choose `CPU` or `MPS` to run based on your device, but training speed and compatibility will differ significantly.  
-If you need to install or switch PyTorch versions, refer to [torch_stable](https://download.pytorch.org/whl/torch_stable.html) and [this link](https://blog.csdn.net/weixin_45456738/article/details/141029610?ops_request_misc=&request_id=&biz_id=102&utm_term=%E5%AE%89%E8%A3%85torch&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-2-141029610.nonecase&spm=1018.2226.3001.4187)
+To switch PyTorch backends, run `uv sync --no-default-groups --group <cpu|cu124|cu126|cu128|cu130>`; for more builds, refer to [torch_stable](https://download.pytorch.org/whl/torch_stable.html).
 
 </details>
 
@@ -351,7 +358,7 @@ python train_full_sft.py --from_resume 1
 #### 2.1 Pretraining (Required)
 
 ```bash
-cd trainer && python train_pretrain.py
+uv run -m trainer.train_pretrain
 ```
 
 > After training, `out/pretrain_*.pth` will be produced as output weights (where `*` is the model dimension, default `768`)
@@ -359,7 +366,7 @@ cd trainer && python train_pretrain.py
 #### 2.2 Instruction Fine-tuning (Required)
 
 ```bash
-cd trainer && python train_full_sft.py
+uv run -m trainer.train_full_sft
 ```
 
 > After training, `out/full_sft_*.pth` will be produced as output weights (where `full` indicates full-parameter fine-tuning)
@@ -1920,11 +1927,11 @@ Alternatively, test it with the mobile app.
 
 ## 👨‍💻 More Content
 
-* <a href="https://github.com/jingyaogong/minimind/discussions/618">🔗Fine-tuning Diffusion Language Models from MiniMind-LLM</a>
+* <a href="https://github.com/qinhy/minimind/discussions/618">🔗Fine-tuning Diffusion Language Models from MiniMind-LLM</a>
 
-* <a href="https://github.com/jingyaogong/minimind/discussions/611">🔗Description of the Model's generate Method</a>
+* <a href="https://github.com/qinhy/minimind/discussions/611">🔗Description of the Model's generate Method</a>
 
-* <a href="https://github.com/jingyaogong/minimind/discussions/704">🔗Training Linear Attention Models from MiniMind</a>
+* <a href="https://github.com/qinhy/minimind/discussions/704">🔗Training Linear Attention Models from MiniMind</a>
 
 # 📌 Acknowledgments
 
@@ -1933,9 +1940,9 @@ Alternatively, test it with the mobile app.
 > The documentation is long, and omissions are inevitable. Feedback via Issues or PRs is welcome to help improve the project together.<br/>
 > Your support and suggestions are important driving forces for the continuous iteration of this project!
 
-## 🤝[Contributors](https://github.com/jingyaogong/minimind/graphs/contributors)
+## 🤝[Contributors](https://github.com/qinhy/minimind/graphs/contributors)
 
-<a href="https://github.com/jingyaogong/minimind/graphs/contributors">
+<a href="https://github.com/qinhy/minimind/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=jingyaogong/minimind" />
 </a>
 
@@ -1943,15 +1950,15 @@ Alternatively, test it with the mobile app.
 
 Thanks to the following contributors for sharing training notes, data processing experience, tutorials, and code walkthroughs:
 
-* [@ipfgao](https://github.com/ipfgao): [🔗Training Step Records](https://github.com/jingyaogong/minimind/issues/26)
+* [@ipfgao](https://github.com/ipfgao): [🔗Training Step Records](https://github.com/qinhy/minimind/issues/26)
 
-* [@WangRongsheng](https://github.com/WangRongsheng): [🔗Large Dataset Preprocessing](https://github.com/jingyaogong/minimind/issues/39)
+* [@WangRongsheng](https://github.com/WangRongsheng): [🔗Large Dataset Preprocessing](https://github.com/qinhy/minimind/issues/39)
 
-* [@pengqianhan](https://github.com/pengqianhan): [🔗A Concise Tutorial](https://github.com/jingyaogong/minimind/issues/73)
+* [@pengqianhan](https://github.com/pengqianhan): [🔗A Concise Tutorial](https://github.com/qinhy/minimind/issues/73)
 
-* [@RyanSunn](https://github.com/RyanSunn): [🔗Inference Process Learning Notes](https://github.com/jingyaogong/minimind/issues/75)
+* [@RyanSunn](https://github.com/RyanSunn): [🔗Inference Process Learning Notes](https://github.com/qinhy/minimind/issues/75)
 
-* [@Nijikadesu](https://github.com/Nijikadesu): [🔗Breaking Down Project Code in Interactive Notebook Format](https://github.com/jingyaogong/minimind/issues/213)
+* [@Nijikadesu](https://github.com/Nijikadesu): [🔗Breaking Down Project Code in Interactive Notebook Format](https://github.com/qinhy/minimind/issues/213)
 
 * [@jaylearnstocode](https://github.com/jaylearnstocode): [🔗Visualization of Model Architecture, Attention Mechanisms, and Training Pipelines](https://llm-visualization-minimind.vercel.app/)
 
@@ -2020,7 +2027,7 @@ If `MiniMind` has been helpful to your research or work, feel free to cite:
   title = {MiniMind: Train a Tiny LLM from Scratch},
   author = {Jingyao Gong},
   year = {2024},
-  url = {https://github.com/jingyaogong/minimind},
+  url = {https://github.com/qinhy/minimind},
   note = {GitHub repository}
 }
 ```

@@ -7,10 +7,10 @@
 <div align="center">
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=jingyaogong/minimind)
-[![GitHub Repo stars](https://img.shields.io/github/stars/jingyaogong/minimind?style=social)](https://github.com/jingyaogong/minimind/stargazers)
+[![GitHub Repo stars](https://img.shields.io/github/stars/jingyaogong/minimind?style=social)](https://github.com/qinhy/minimind/stargazers)
 [![GitHub Code License](https://img.shields.io/github/license/jingyaogong/minimind)](LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/jingyaogong/minimind)](https://github.com/jingyaogong/minimind/commits/master)
-[![GitHub pull request](https://img.shields.io/badge/PRs-welcome-blue)](https://github.com/jingyaogong/minimind/pulls)
+[![GitHub last commit](https://img.shields.io/github/last-commit/jingyaogong/minimind)](https://github.com/qinhy/minimind/commits/master)
+[![GitHub pull request](https://img.shields.io/badge/PRs-welcome-blue)](https://github.com/qinhy/minimind/pulls)
 [![Collection](https://img.shields.io/badge/🤗-MiniMind%20%20Collection-blue)](https://huggingface.co/collections/jingyaogong/minimind-66caf8d999f5c7fa64f399e5)
 
 </div>
@@ -34,7 +34,7 @@
 * 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。
 * MiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。
 * 项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。
-* MiniMind 同时拓展了视觉模态模型 [MiniMind-V](https://github.com/jingyaogong/minimind-v)、多模态 Omni 模型 [MiniMind-O](https://github.com/jingyaogong/minimind-o)、扩散语言模型（MiniMind-dLM）、线性模型（MiniMind-Linear），详见 [Discussion](https://github.com/jingyaogong/minimind/discussions)。
+* MiniMind 同时拓展了视觉模态模型 [MiniMind-V](https://github.com/qinhy/minimind-v)、多模态 Omni 模型 [MiniMind-O](https://github.com/qinhy/minimind-o)、扩散语言模型（MiniMind-dLM）、线性模型（MiniMind-Linear），详见 [Discussion](https://github.com/qinhy/minimind/discussions)。
 * 项目所有核心算法代码均从 0 使用 PyTorch 原生实现，不依赖第三方库提供的高层抽象接口。
 * 这不仅是一个大语言模型全阶段开源复现项目，也是一套面向 LLM 入门与实践的教程。
 * 希望此项目能为更多人提供一个可复现、可理解、可扩展的起点，一起感受创造的乐趣，并推动更广泛 AI 社区的进步。
@@ -127,7 +127,7 @@ MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿�
 - 支持在 C-Eval、C-MMLU、OpenBookQA 等第三方测评集上进行评测，并支持通过 YaRN 实现 RoPE 长文本外推。
 - 提供兼容 OpenAI API 协议的极简服务端，便于接入 FastGPT、Open-WebUI 等第三方 Chat UI，并支持 `reasoning_content`、`tool_calls`、`open_thinking`。
 - 提供基于 Streamlit 的极简聊天 WebUI，支持思考展示、工具选择与多轮 Tool Call。
-- 包含实验性拓展：离散扩散语言模型（[dLM](https://github.com/jingyaogong/minimind/discussions/618)）与线性注意力模型（[Linear Attention](https://github.com/jingyaogong/minimind/discussions/704)），均可基于主线 AR 模型进行续训。
+- 包含实验性拓展：离散扩散语言模型（[dLM](https://github.com/qinhy/minimind/discussions/618)）与线性注意力模型（[Linear Attention](https://github.com/qinhy/minimind/discussions/704)），均可基于主线 AR 模型进行续训。
 
 #### 🎉 已发布模型列表
 
@@ -183,7 +183,7 @@ MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿�
 <summary> <b>2025-04-26</b> </summary>
 
 - 重要更新
-- 如有兼容性需要，可访问[🔗旧仓库内容🔗](https://github.com/jingyaogong/minimind/tree/7da201a944a90ed49daef8a0265c959288dff83a)。
+- 如有兼容性需要，可访问[🔗旧仓库内容🔗](https://github.com/qinhy/minimind/tree/7da201a944a90ed49daef8a0265c959288dff83a)。
 - MiniMind模型参数完全改名，对齐Transformers库模型（统一命名）。
 - generate方式重构，继承自GenerationMixin类。
 - 🔥支持llama.cpp、vllm、ollama等热门三方生态。
@@ -206,7 +206,7 @@ minimind2系列旧模型均经过权重映射+（微调训练）QKVO线性层校
 **2025-02-09**
 - 迎来发布以来重大更新，Release minimind2 Series。
 - 代码几乎全部重构，使用更简洁明了的统一结构。
-  如有旧代码的兼容性需要，可访问[🔗旧仓库内容🔗](https://github.com/jingyaogong/minimind/tree/6e9cd28ef9b34a0a10afbdf6f59e65cb6e628efb)。
+  如有旧代码的兼容性需要，可访问[🔗旧仓库内容🔗](https://github.com/qinhy/minimind/tree/6e9cd28ef9b34a0a10afbdf6f59e65cb6e628efb)。
 - 免去数据预处理步骤。统一数据集格式，更换为`jsonl`格式杜绝数据集下载混乱的问题。
 - minimind2系列效果相比MiniMind-V1显著提升。
 - 小问题：{kv-cache写法更标准、MoE的负载均衡loss被考虑等等}
@@ -219,7 +219,7 @@ minimind2系列旧模型均经过权重映射+（微调训练）QKVO线性层校
 
 **2024-10-05**
 - 为MiniMind拓展了多模态能力之---视觉
-- 移步孪生项目[minimind-v](https://github.com/jingyaogong/minimind-v)查看详情！
+- 移步孪生项目[minimind-v](https://github.com/qinhy/minimind-v)查看详情！
 
 **2024-09-27**
 - 09-27更新pretrain数据集的预处理方式，为了保证文本完整性，放弃预处理成.bin训练的形式（轻微牺牲训练速度）。
@@ -253,17 +253,26 @@ minimind2系列旧模型均经过权重映射+（微调训练）QKVO线性层校
 * Ubuntu==20.04
 * CUDA==12.2
 * Python==3.10.16
-* [requirements.txt](./requirements.txt)
+* [pyproject.toml](./pyproject.toml) / [uv.lock](./uv.lock)
 
 </details>
 
 ## 第0步
 
+本项目使用 [uv](https://docs.astral.sh/uv/) 管理 Python 版本与依赖（Linux / Windows 默认安装 CUDA 版 PyTorch `cu126`，macOS 自动使用 PyPI / MPS 版本）：
+
 ```bash
-# 克隆仓库、安装依赖
-git clone --depth 1 https://github.com/jingyaogong/minimind
-cd minimind && pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple
+# 克隆仓库、同步依赖（默认启用 CUDA 版 PyTorch）
+git clone --depth 1 https://github.com/qinhy/minimind
+cd minimind
+uv sync
+# 如需使用国内 PyPI 镜像，可附加：--default-index https://mirrors.aliyun.com/pypi/simple
+# 如需切换 CPU 或其他 CUDA 版本（cpu / cu124 / cu126 / cu128 / cu130）：
+# uv sync --no-default-groups --group cu130
+# uv sync --no-default-groups --group cpu
 ```
+
+> 默认环境下可直接使用 `uv run ...` 运行脚本，或先激活虚拟环境（Linux/macOS：`source .venv/bin/activate`；Windows：`.venv\Scripts\activate`）。若通过 `--no-default-groups --group ...` 切换了非默认 PyTorch 后端，运行时请加上 `uv run --no-sync ...` 或先激活 `.venv`。
 
 ## Ⅰ 🚀 模型推理
 
@@ -272,7 +281,7 @@ cd minimind && pip install -r requirements.txt -i https://mirrors.aliyun.com/pyp
 在项目根目录：
 ```bash
 # 方式1
-modelscope download --model gongjy/minimind-3 --local_dir ./minimind-3
+uv run modelscope download --model gongjy/minimind-3 --local_dir ./minimind-3
 # 方式2
 git clone https://huggingface.co/jingyaogong/minimind-3
 ```
@@ -281,17 +290,16 @@ git clone https://huggingface.co/jingyaogong/minimind-3
 
 ```bash
 # 方式1：使用 Transformers 格式模型
-python eval_llm.py --load_from ./minimind-3
+uv run eval_llm.py --load_from ./minimind-3
 # 方式2：基于 PyTorch 模型（确保./out目录下有对应权重）
-python eval_llm.py --load_from ./model --weight full_sft
+uv run eval_llm.py --load_from ./model --weight full_sft
 ```
 
 ### 3'（可选）WebUI
 
 ```bash
-# 可能需要`python>=3.10`，安装 `pip install streamlit`
 # ⚠️ 须先将 transformers 格式模型文件夹复制到 ./scripts/ 目录下（例如：cp -r minimind-3 ./scripts/minimind-3），web_demo 脚本会自动扫描该目录下包含权重文件的子文件夹，如不存在则报错
-cd scripts && streamlit run web_demo.py
+cd scripts && uv run streamlit run web_demo.py
 ```
 
 ### 4'（可选）第三方推理框架
@@ -308,14 +316,13 @@ vllm serve /path/to/model --served-model-name "minimind"
 <details>
 <summary>注：提前确认 Torch 的可用后端</summary>
 
-```python
-import torch
-print(torch.cuda.is_available())
+```bash
+uv run python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
 ```
 
 若你计划使用 CUDA 训练，建议先确认当前环境是否已正确识别 GPU。  
 若 `cuda` 不可用，也仍可根据自身设备选择 `CPU` 或 `MPS` 运行，但训练速度与兼容性会有非常大的差异。  
-如需安装或更换 PyTorch 版本，可参考 [torch_stable](https://download.pytorch.org/whl/torch_stable.html) 与[链接](https://blog.csdn.net/weixin_45456738/article/details/141029610?ops_request_misc=&request_id=&biz_id=102&utm_term=%E5%AE%89%E8%A3%85torch&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-2-141029610.nonecase&spm=1018.2226.3001.4187)
+如需切换 PyTorch 后端，可运行 `uv sync --no-default-groups --group <cpu|cu124|cu126|cu128|cu130>`；更多版本可参考 [torch_stable](https://download.pytorch.org/whl/torch_stable.html)。
 
 </details>
 
@@ -352,7 +359,7 @@ python train_full_sft.py --from_resume 1
 #### 2.1 预训练（必须）
 
 ```bash
-cd trainer && python train_pretrain.py
+uv run -m trainer.train_pretrain
 ```
 
 > 训练后，将得到 `out/pretrain_*.pth` 作为输出权重（其中 `*` 为模型 dimension，默认为 `768`）
@@ -360,7 +367,7 @@ cd trainer && python train_pretrain.py
 #### 2.2 指令微调（必须）
 
 ```bash
-cd trainer && python train_full_sft.py
+uv run -m trainer.train_full_sft
 ```
 
 > 训练后，将得到 `out/full_sft_*.pth` 作为输出权重（其中 `full` 表示全参数微调）
@@ -1920,11 +1927,11 @@ python llmexport.py --path /path/to/模型路径/ --export mnn --hqq --dst_path 
 
 ## 👨‍💻 更多内容
 
-* <a href="https://github.com/jingyaogong/minimind/discussions/618">🔗从MiniMind-LLM微调扩散语言模型</a>
+* <a href="https://github.com/qinhy/minimind/discussions/618">🔗从MiniMind-LLM微调扩散语言模型</a>
 
-* <a href="https://github.com/jingyaogong/minimind/discussions/611">🔗模型的generate方法说明</a>
+* <a href="https://github.com/qinhy/minimind/discussions/611">🔗模型的generate方法说明</a>
 
-* <a href="https://github.com/jingyaogong/minimind/discussions/704">🔗从 MiniMind 训练线性注意力模型</a>
+* <a href="https://github.com/qinhy/minimind/discussions/704">🔗从 MiniMind 训练线性注意力模型</a>
 
 # 📌 致谢
 
@@ -1933,9 +1940,9 @@ python llmexport.py --path /path/to/模型路径/ --export mnn --hqq --dst_path 
 > 文档篇幅较长，难免存在疏漏之处，欢迎通过 Issues 交流反馈，或提交 PR 一起改进项目<br/>
 > 您的支持与建议，都是这个项目持续迭代的重要动力！
 
-## 🤝[贡献者](https://github.com/jingyaogong/minimind/graphs/contributors)
+## 🤝[贡献者](https://github.com/qinhy/minimind/graphs/contributors)
 
-<a href="https://github.com/jingyaogong/minimind/graphs/contributors">
+<a href="https://github.com/qinhy/minimind/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=jingyaogong/minimind" />
 </a>
 
@@ -1943,15 +1950,15 @@ python llmexport.py --path /path/to/模型路径/ --export mnn --hqq --dst_path 
 
 感谢以下贡献者在训练记录、数据处理、教程整理与项目拆解等方面提供的帮助与分享：
 
-* [@ipfgao](https://github.com/ipfgao)：[🔗训练步骤记录](https://github.com/jingyaogong/minimind/issues/26)
+* [@ipfgao](https://github.com/ipfgao)：[🔗训练步骤记录](https://github.com/qinhy/minimind/issues/26)
 
-* [@WangRongsheng](https://github.com/WangRongsheng)：[🔗大型数据集预处理](https://github.com/jingyaogong/minimind/issues/39)
+* [@WangRongsheng](https://github.com/WangRongsheng)：[🔗大型数据集预处理](https://github.com/qinhy/minimind/issues/39)
 
-* [@pengqianhan](https://github.com/pengqianhan)：[🔗一个简明教程](https://github.com/jingyaogong/minimind/issues/73)
+* [@pengqianhan](https://github.com/pengqianhan)：[🔗一个简明教程](https://github.com/qinhy/minimind/issues/73)
 
-* [@RyanSunn](https://github.com/RyanSunn)：[🔗推理过程学习记录](https://github.com/jingyaogong/minimind/issues/75)
+* [@RyanSunn](https://github.com/RyanSunn)：[🔗推理过程学习记录](https://github.com/qinhy/minimind/issues/75)
 
-* [@Nijikadesu](https://github.com/Nijikadesu)：[🔗以交互笔记本方式分解项目代码](https://github.com/jingyaogong/minimind/issues/213)
+* [@Nijikadesu](https://github.com/Nijikadesu)：[🔗以交互笔记本方式分解项目代码](https://github.com/qinhy/minimind/issues/213)
 
 * [@jaylearnstocode](https://github.com/jaylearnstocode)：[🔗模型结构、注意力机制与训练流程可视化](https://llm-visualization-minimind.vercel.app/)
 
@@ -2020,7 +2027,7 @@ python llmexport.py --path /path/to/模型路径/ --export mnn --hqq --dst_path 
   title = {MiniMind: Train a Tiny LLM from Scratch},
   author = {Jingyao Gong},
   year = {2024},
-  url = {https://github.com/jingyaogong/minimind},
+  url = {https://github.com/qinhy/minimind},
   note = {GitHub repository, accessed 2026}
 }
 ```

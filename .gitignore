@@ -1,6 +1,10 @@
 __pycache__/
 *.pyc
 .DS_Store
+.venv/
 out
 website/
 docs-minimind/
+minimind_dataset/
+minimind-3/
+uv.lock
