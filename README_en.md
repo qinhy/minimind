@@ -1258,7 +1258,7 @@ python train_agent.py
 # Start sglang server first:
 python -m sglang.launch_server --model-path ./minimind-3 --attention-backend triton --host 0.0.0.0 --port 8998
 # Training parameters for reference:
-python train_agent.py --rollout_engine sglang --sglang_base_url http://localhost:8998 --sglang_shared_path ./ckpt_mm --data_path ./minimid_dataset/agent_rl_math.jsonl --use_wandb
+python train_agent.py --rollout_engine sglang --sglang_base_url http://localhost:8998 --sglang_shared_path ./ckpt_mm --data_path ./minimind_dataset/agent_rl_math.jsonl --use_wandb
 ```
 
 > The trained model weight files are saved by default every `save_interval steps` as: `agent_*.pth`
